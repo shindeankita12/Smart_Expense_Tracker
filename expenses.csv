@@ -1,0 +1,26 @@
+Date,Amount,Category,Description
+2025-01-05,30.0,Food,Breakfast
+2025-01-06,15.0,Transport,Taxi
+2025-01-07,100.0,Utilities,Electricity bill
+2025-01-08,50.0,Entertainment,Movie
+2025-01-09,25.0,Food,Snacks
+2025-11-24,270.75,Food,Dinner with Friend
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-01-10,50.0,Food,Lunch
+2025-01-12,20.0,Transport,Bus fare
+2025-11-24,100.0,Food,Dinner with Friend
+2025-11-24,100.0,Food,Dinner with Friend
+"python -u ""c:\Users\testk\Desktop\SmartExpenseTracker\expense_tracker.py""",1000.0,Food,Dinner with Frienf
